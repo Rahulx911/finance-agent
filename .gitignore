@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+memory.json
+.env
+transcripts/*.log
